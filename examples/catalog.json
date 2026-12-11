@@ -1,0 +1,29 @@
+{
+  "components": {
+    "Card": {
+      "props": { "title": { "type": "string", "required": true } },
+      "children": true
+    },
+    "Stack": {
+      "props": {
+        "gap": { "type": "number" },
+        "direction": { "type": "string", "enum": ["row", "column"] }
+      },
+      "children": true
+    },
+    "Text": {
+      "props": {
+        "text": { "type": "string", "required": true },
+        "tone": { "type": "string", "enum": ["plain", "muted", "strong"] }
+      },
+      "children": false
+    },
+    "Button": {
+      "props": {
+        "label": { "type": "string", "required": true },
+        "disabled": { "type": "boolean" }
+      },
+      "children": false
+    }
+  }
+}

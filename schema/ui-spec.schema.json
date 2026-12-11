@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/MegaStretch23/agent-ui-schema/schema/ui-spec.schema.json",
+  "title": "agent-ui-schema UI spec (structure only)",
+  "description": "Structure of a UI spec. This schema does NOT know the catalog: whether a component name is registered, and whether its props are valid, is checked by validateSpec(spec, catalog).",
+  "type": "object",
+  "required": ["root", "elements"],
+  "additionalProperties": false,
+  "properties": {
+    "root": { "type": "string", "minLength": 1 },
+    "elements": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["component"],
+        "additionalProperties": false,
+        "properties": {
+          "component": { "type": "string", "minLength": 1 },
+          "props": { "type": "object" },
+          "children": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

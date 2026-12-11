@@ -91,6 +91,15 @@ An invalid spec renders nothing. A catalog entry the spec uses but the registry 
   - Scope here is the smaller set listed under "What this package does not do". json-render covers state, actions, streaming and many more renderers.
 - **@mcp-ui/server** (`MCP-UI-Org/mcp-ui`, Apache-2.0, https://github.com/MCP-UI-Org/mcp-ui, npm `@mcp-ui/server`): an SDK that creates UI resources delivered over the Model Context Protocol (MCP Apps). This package does not use MCP. A spec from here can be sent inside a tool result by your own code; nothing in this package wraps MCP.
 
+## Demand context
+
+Sources for the comparison above (links only; counts change, check them at the link):
+
+- json-render stars: https://github.com/vercel-labs/json-render
+- @json-render/core npm downloads (last month): https://api.npmjs.org/downloads/point/last-month/@json-render/core
+- @mcp-ui/server npm downloads (last month): https://api.npmjs.org/downloads/point/last-month/@mcp-ui/server
+- @mcp-ui/server source: https://github.com/MCP-UI-Org/mcp-ui
+
 ## Tests
 
 ```sh
